@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Projet
+.env
+data/
+init/
+.claude/settings.local.json
