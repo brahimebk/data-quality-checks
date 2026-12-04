@@ -13,4 +13,5 @@
            Depuis le MacBook, connection à VS Code à la VM (Remote-SSH)
            De comprendre comment les fichiers '.md' fonctionne sur Claude
 - Bloqué / questions :
-           Appris : une clé YubiKey ne fonctionne qu'avec le fichier de clé créé pour elle.
+           Problème avec UseKeyChain qui a été refusé par OpenSSH (Homebrew)
+           Git Push refusé car "gh auth setup-git" n'était pas lancé.
